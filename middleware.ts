@@ -40,6 +40,12 @@ export default async function middleware(req: NextRequest) {
     if (!authUser) return NextResponse.redirect(new URL(`/auth/login?return=${curPath}`, req.url));
   }
 
+  if (curPath === "/products" || curPath.startsWith("/products/")) {
+    const redirectUrl = req.nextUrl.clone();
+    redirectUrl.pathname = curPath.replace(/^\/products(?=\/|$)/, "/p");
+    return NextResponse.redirect(redirectUrl);
+  }
+
   // Stores
   if (curPath.startsWith("/stores")) {
     if (curPath.includes("/promotions/")) {

@@ -47,7 +47,7 @@ export default function ProductItem({
   const weight = useProductWeightBuilder(product);
   const pricePerUnit = usePricePerUnit(calculatedAmount, product);
   const href = useMemo(() => {
-    return `/products/${product.id}-${slugifyProductName(product.name)}${branchSlug ? `/${branchSlug}` : ""}`;
+    return `/p/${product.id}-${slugifyProductName(product.name)}${branchSlug ? `/${branchSlug}` : ""}`;
   }, [product.id, product.name, branchSlug]);
   const [image, setImage] = useState(
     productImageUrlWithTimestamp(product, 500),

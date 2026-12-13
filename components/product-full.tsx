@@ -27,9 +27,9 @@ export default function ProductFull({ product, stock }: ProductFullProps) {
 
   const searchRoute = useMemo(() => {
     if (!stock || (!stock.store && stock.branch)) return "/search";
-    if (stock.store && !stock.branch) return `/stores/${stock.store.slug}`;
+    if (stock.store && !stock.branch) return `/s/${stock.store.slug}`;
     if (stock.branch)
-      return `/stores/${stock.store?.slug ?? stock.branch.storeSlug}/${stock.branch.slug}`;
+      return `/s/${stock.store?.slug ?? stock.branch.storeSlug}/${stock.branch.slug}`;
   }, [stock]);
 
   return (

@@ -156,7 +156,7 @@ export function objectToBase64<T>(ob: T): string {
 }
 
 export function buildProductBaseUrl(product: Product, stock?: Stock): string {
-  return `https://pricetra.com/products/${product.id}${
+  return `https://pricetra.com/p/${product.id}${
     stock?.branch ? `/${stock.branch.slug}` : ""
   }`;
 }

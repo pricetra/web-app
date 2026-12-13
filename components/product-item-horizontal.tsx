@@ -45,7 +45,7 @@ export default function ProductItemHorizontal({
       trail = `?stockId=${product.stock.id}`;
     }
 
-    return `/products/${product.id}-${slugifyProductName(product.name)}${trail}`;
+    return `/p/${product.id}-${slugifyProductName(product.name)}${trail}`;
   }, [product.id, product.name, product.stock, branchSlug]);
   const [image, setImage] = useState(productImageUrlWithTimestamp(product, 500));
 

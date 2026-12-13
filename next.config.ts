@@ -2,6 +2,12 @@ import { withSentryConfig } from "@sentry/nextjs";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      { source: "/p/:path*", destination: "/products/:path*" },
+      { source: "/s/:path*", destination: "/stores/:path*" },
+    ];
+  },
   images: {
     remotePatterns: [
       {
