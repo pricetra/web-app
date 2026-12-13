@@ -69,7 +69,7 @@ export default function AddStoreClient({
           `New store ${store.name} was added for ${businessForm.firstName} ${businessForm.lastName} (${businessForm.email})! Redirecting.`,
         );
         const branch = branches[0];
-        router.push(`/stores/${store.slug}/${branch.slug}`);
+        router.push(`/s/${store.slug}/${branch.slug}`);
       })
       .catch((err) => {
         if (!err) return;
@@ -102,7 +102,7 @@ export default function AddStoreClient({
             if (!data) return;
 
             toast.success(`New store ${data.createStore.name} was added!`);
-            // router.push(`/stores/${store.slug}`);
+            // router.push(`/s/${store.slug}`);
           });
         }}
       >
@@ -190,7 +190,7 @@ export default function AddStoreClient({
 
                 {formik.values.name.length > 0 && (
                   <FieldDescription>
-                    pricetra.com/stores/
+                    pricetra.com/s/
                     <b className="text-zinc-700">
                       {slugify(formik.values.name, { lower: true })}
                     </b>

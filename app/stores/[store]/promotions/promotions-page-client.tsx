@@ -53,11 +53,11 @@ export default function PromotionsPageClient({
       <NavPageIndicator
         title={store.name}
         imgSrc={createCloudinaryUrl(store.logo, 100, 100)}
-        href={`/stores/${store.slug}`}
+        href={`/s/${store.slug}`}
       />,
     );
     setSearchPlaceholder(`Search ${store.name}`);
-    setSearchQueryPath(`/stores/${store.slug}`);
+    setSearchQueryPath(`/s/${store.slug}`);
 
     return () => {
       resetAll();
@@ -76,7 +76,7 @@ export default function PromotionsPageClient({
     setNavTools(
       <>
         <Button
-          href={`/stores/${store.slug}/manage`}
+          href={`/s/${store.slug}/manage`}
           variant="pricetra"
           className="bg-transparent text-pricetra-green-heavy-dark hover:bg-green-50 font-bold border border-transparent hover:border-green-100 shadow-none"
           size={isSmallScreen ? "xs" : "default"}
@@ -112,7 +112,7 @@ export default function PromotionsPageClient({
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
             {flyers.map((flyer) => (
               <Link
-                href={`/stores/${store.slug}/promotions/${flyer.uid}`}
+                href={`/s/${store.slug}/promotions/${flyer.uid}`}
                 key={flyer.uid}
               >
                 <FlyerCard flyer={flyer as StorefrontFlyer} store={store} />

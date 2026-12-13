@@ -29,7 +29,7 @@ export default function ProductDetails({
   locationInput,
 }: ProductDetailsProps) {
   const productUrlPath = useMemo(
-    () => `/products/${product.id}-${slugifyProductName(product.name)}`,
+    () => `/p/${product.id}-${slugifyProductName(product.name)}`,
     [product.id, product.name],
   );
   const [accordionValues, setAccordionValues] = useState<string[]>([

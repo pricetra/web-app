@@ -30,7 +30,7 @@ export default function ShowFlyersStorefront({
       <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
         {data.storefrontFlyers.flyers.map((flyer) => (
           <Link
-            href={`/stores/${store.slug}/promotions/${flyer.uid}`}
+            href={`/s/${store.slug}/promotions/${flyer.uid}`}
             key={flyer.uid}
           >
             <FlyerCard flyer={flyer as StorefrontFlyer} store={store} />

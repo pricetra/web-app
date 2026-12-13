@@ -46,11 +46,11 @@ export default function FlyerViewPageClient({
       <NavPageIndicator
         title={flyer.store.name}
         imgSrc={createCloudinaryUrl(flyer.store.logo, 100, 100)}
-        href={`/stores/${flyer.store.slug}`}
+        href={`/s/${flyer.store.slug}`}
       />,
     );
     setSearchPlaceholder(`Search ${flyer.store.name}`);
-    setSearchQueryPath(`/stores/${flyer.store.slug}`);
+    setSearchQueryPath(`/s/${flyer.store.slug}`);
 
     return () => {
       resetAll();

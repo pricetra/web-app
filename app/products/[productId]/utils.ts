@@ -186,7 +186,7 @@ export async function fetchAndHandleProduct(
   const nameSlug = slugifyProductName(productSummary.name);
   const paramBuilder = new URLSearchParams(searchParams);
   const paramStr = paramBuilder.size > 0 ? `?${paramBuilder.toString()}` : ''
-  const fullPath = `/products/${productSummary.id}-${nameSlug}${productSummary.branchSlug ? `/${productSummary.branchSlug}` : ""}${restPath}${paramStr}`;
+  const fullPath = `/p/${productSummary.id}-${nameSlug}${productSummary.branchSlug ? `/${productSummary.branchSlug}` : ""}${restPath}${paramStr}`;
   let redirectNeeded = false;
   if (id !== productSummary.id.toString()) {
     redirectNeeded = true;

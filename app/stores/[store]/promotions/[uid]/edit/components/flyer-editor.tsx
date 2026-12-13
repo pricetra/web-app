@@ -84,7 +84,7 @@ export default function FlyerEditor({}: FlyerEditorSectionProps) {
   useEffect(() => {
     if (!publishData?.publishDraftStorefrontFlyer) return;
 
-    router.push(`/stores/${flyer.store?.slug}/promotions/${flyer.uid}`);
+    router.push(`/s/${flyer.store?.slug}/promotions/${flyer.uid}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [publishData]);
 

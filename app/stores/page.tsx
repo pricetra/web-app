@@ -12,7 +12,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      url: "https://pricetra.com/stores",
+      url: "https://pricetra.com/s",
     },
   };
 }

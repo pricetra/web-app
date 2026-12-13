@@ -95,11 +95,11 @@ export default function SelectedStorePageClient({
           100,
           startOfNextSundayUTC(),
         )}
-        href={`/stores/${store.slug}`}
+        href={`/s/${store.slug}`}
       />,
     );
     setSearchPlaceholder(`Search ${store.name}`);
-    setSearchQueryPath(`/stores/${store.slug}`);
+    setSearchQueryPath(`/s/${store.slug}`);
 
     setSearchBadge(store.name ?? undefined);
 
@@ -120,7 +120,7 @@ export default function SelectedStorePageClient({
     setNavTools(
       <>
         <Button
-          href={`/stores/${store.slug}/manage`}
+          href={`/s/${store.slug}/manage`}
           variant="pricetra"
           className="bg-transparent text-pricetra-green-heavy-dark hover:bg-green-50 font-bold border border-transparent hover:border-green-100 shadow-none"
           size={isSmallScreen ? "xs" : "default"}

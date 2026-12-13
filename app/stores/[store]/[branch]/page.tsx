@@ -79,7 +79,7 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://pricetra.com/stores/${storeData.findStore.slug}/${storeData.findBranch.slug}`,
+      url: `https://pricetra.com/s/${storeData.findStore.slug}/${storeData.findBranch.slug}`,
     },
   };
 }

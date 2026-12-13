@@ -37,10 +37,10 @@ export default function StorePageClient() {
   useLayoutEffect(() => {
     resetAll();
     setPageIndicator(
-      <NavPageIndicator title="Stores" icon={MdStorefront} href="/stores" />
+      <NavPageIndicator title="Stores" icon={MdStorefront} href="/s" />
     );
     setSearchPlaceholder("Search stores");
-    setSearchQueryPath("/stores");
+    setSearchQueryPath("/s");
 
     return () => {
       resetAll();
@@ -57,7 +57,7 @@ export default function StorePageClient() {
               {data.allStores.paginator.total !== 0 ? (
                 data.allStores.stores.map((s, i) => (
                   <Link
-                    href={`/stores/${s.slug}`}
+                    href={`/s/${s.slug}`}
                     className="flex flex-1 flex-row gap-4"
                     key={`store-${s.slug}-${i}`}
                   >

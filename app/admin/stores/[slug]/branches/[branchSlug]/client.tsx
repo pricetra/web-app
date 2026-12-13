@@ -172,7 +172,7 @@ export default function BranchDetailClient({
                     />
                   </InputGroup>
                   <FieldDescription>
-                    pricetra.com/stores/{storeSlug}/
+                    pricetra.com/s/{storeSlug}/
                     {slugify(editSlug || "", { lower: true, strict: true })}
                   </FieldDescription>
                   <div className="flex flex-row gap-2 mt-2">

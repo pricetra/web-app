@@ -44,7 +44,7 @@ export default function StockFull({
     <div className="flex flex-row justify-between gap-5">
       <div className="flex flex-1 flex-row gap-4">
         <Link
-          href={`/stores/${stock.store.slug}`}
+          href={`/s/${stock.store.slug}`}
           className="size-[50px] xl:size-[60px]"
         >
           <Image
@@ -71,7 +71,7 @@ export default function StockFull({
           )}
 
           <div className="flex w-full flex-row items-center gap-2.5">
-            <Link href={`/stores/${stock.store.slug}/${stock.branch.slug}`}>
+            <Link href={`/s/${stock.store.slug}/${stock.branch.slug}`}>
               <h3 className="flex-1 text-base xl:text-lg font-bold line-clamp-2 leading-none">
                 {stock.store.name}
               </h3>

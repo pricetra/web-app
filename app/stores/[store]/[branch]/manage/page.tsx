@@ -66,7 +66,7 @@ export default async function ManageBranchPage({ params }: Props) {
   const authToken = cookieStore.get(AUTH_TOKEN_KEY)?.value;
   if (!authToken) {
     redirect(
-      `/auth/login?return=/stores/${storeData.slug}/${branchData.slug}/manage`,
+      `/auth/login?return=/s/${storeData.slug}/${branchData.slug}/manage`,
     );
   }
 
@@ -76,7 +76,7 @@ export default async function ManageBranchPage({ params }: Props) {
     branchData.id,
   );
   if (!storeUser) {
-    redirect(`/stores/${storeData.slug}/${branchData.slug}`);
+    redirect(`/s/${storeData.slug}/${branchData.slug}`);
   }
 
   return (

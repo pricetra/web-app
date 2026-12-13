@@ -44,13 +44,13 @@ const FallbackIcon: React.FC = () => (
 function taskLink(taskType: StorefrontSetupTaskType, store: Store, branch?: Branch) {
   switch (taskType) {
     case StorefrontSetupTaskType.Logo:
-      return `/stores/${store.slug}/manage#${TOGGLE_EDIT_DETAILS_ID}`
+      return `/s/${store.slug}/manage#${TOGGLE_EDIT_DETAILS_ID}`
     case StorefrontSetupTaskType.Branch:
-      return `/stores/${store.slug}/manage#${TOGGLE_CREATE_BRANCH_ID}`
+      return `/s/${store.slug}/manage#${TOGGLE_CREATE_BRANCH_ID}`
     case StorefrontSetupTaskType.Stocks:
-      return `/stores/${store.slug}${branch ? `/${branch.slug}` : ''}/manage#${TOGGLE_ADD_PRODUCT_ID}`
+      return `/s/${store.slug}${branch ? `/${branch.slug}` : ''}/manage#${TOGGLE_ADD_PRODUCT_ID}`
   }
-  return `/stores/${store.slug}/manage`
+  return `/s/${store.slug}/manage`
 }
 
 export type StorefrontSetupTasksBannerProps = {

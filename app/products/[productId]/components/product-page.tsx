@@ -197,14 +197,14 @@ export default function ProductPage({
       <NavPageIndicator
         title={storeName}
         imgSrc={createCloudinaryUrl(storeLogo, 100, 100)}
-        href={`/stores/${storeSlug}/${branchSlug}`}
+        href={`/s/${storeSlug}/${branchSlug}`}
       />,
     );
 
     setSearchBadge(branchName ?? undefined);
     setSearchPlaceholder(`Search ${branchName}`);
     setSearchQueryPath(
-      `/stores/${storeSlug}/${branchSlug}`,
+      `/s/${storeSlug}/${branchSlug}`,
     );
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stockId, productSummary, stockData]);
@@ -406,7 +406,7 @@ export default function ProductPage({
                     Browse more from
                   </h3>
                   <Link
-                    href={`/stores/${stockData.stock.store.slug}/${stockData.stock.branch.slug}`}
+                    href={`/s/${stockData.stock.store.slug}/${stockData.stock.branch.slug}`}
                     className="flex flex-row items-center gap-3"
                   >
                     <Image

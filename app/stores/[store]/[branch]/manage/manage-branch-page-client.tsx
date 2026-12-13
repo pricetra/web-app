@@ -104,13 +104,13 @@ export default function ManageBranchPageClient({
           100,
           startOfNextSundayUTC(),
         )}
-        href={`/stores/${store.slug}`}
-        titleHref={`/stores/${store.slug}/${branch.slug}`}
-        subTitleHref={`/stores/${store.slug}/${branch.slug}/manage`}
+        href={`/s/${store.slug}`}
+        titleHref={`/s/${store.slug}/${branch.slug}`}
+        subTitleHref={`/s/${store.slug}/${branch.slug}/manage`}
       />,
     );
     setSearchPlaceholder(`Search ${branch.name}`);
-    setSearchQueryPath(`/stores/${store.slug}/${branch.slug}`);
+    setSearchQueryPath(`/s/${store.slug}/${branch.slug}`);
 
     return () => {
       resetAll();

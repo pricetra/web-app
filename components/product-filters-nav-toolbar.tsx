@@ -80,7 +80,7 @@ export default function ProductFilterNavToolbar({
 
             return (
               <Button
-                href={`/stores/${path}/manage`}
+                href={`/s/${path}/manage`}
                 variant="default"
                 size="xs"
                 rounded

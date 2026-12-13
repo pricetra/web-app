@@ -130,7 +130,7 @@ export default function StocksClient() {
                 </TableCell>
                 <TableCell className="min-w-[250px]">
                   {s.product && (
-                    <Link href={`/products/${s.product.id}-${slugifyProductName(s.product.name)}${s.branch ? `/${s.branch.slug}` : ""}`} className="flex items-center gap-3">
+                    <Link href={`/p/${s.product.id}-${slugifyProductName(s.product.name)}${s.branch ? `/${s.branch.slug}` : ""}`} className="flex items-center gap-3">
                       <Image
                         src={s.product.image ?? "/placeholder-product.png"}
                         alt={s.product.name ?? "product"}
