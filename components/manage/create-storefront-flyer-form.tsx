@@ -98,7 +98,7 @@ export default function CreateStorefrontFlyerForm({ store }: { store: Store }) {
 
       toast.success("Flyer created successfully.");
       router.push(
-        `/stores/${store.slug}/promotions/${data.createStorefrontFlyer.uid}/edit`,
+        `/s/${store.slug}/promotions/${data.createStorefrontFlyer.uid}/edit`,
       );
     } catch (error) {
       if (error instanceof Error) {

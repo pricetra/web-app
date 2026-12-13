@@ -332,7 +332,7 @@ export default function BusinessForm({ onCancel }: BusinessFormProps) {
 
                     {formik.values.storeName.length > 0 && (
                       <FieldDescription>
-                        pricetra.com/stores/
+                        pricetra.com/s/
                         <b className="text-zinc-700">
                           {slugify(formik.values.storeName, {
                             lower: true,

@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: flyerData.flyerImageId
         ? createCloudinaryUrl(flyerData.flyerImageId)
         : undefined,
-      url: `https://pricetra.com/stores/${store}/promotions/${uid}`,
+      url: `https://pricetra.com/s/${store}/promotions/${uid}`,
     },
   };
 }

@@ -16,7 +16,7 @@ export default function StoreMini({
 }: StoreMiniProps) {
   return (
     <Link
-      href={`/stores/${slug}`}
+      href={`/s/${slug}`}
       className="flex flex-col items-center justify-center gap-3 relative group"
     >
       <div
@@ -44,7 +44,7 @@ export default function StoreMini({
 export function StoreMiniShowMore() {
   return (
     <Link
-      href="/stores"
+      href="/s"
       className="flex flex-col items-center justify-center gap-3"
     >
       <div className="size-10 md:size-14 lg:size-16 rounded-lg md:rounded-xl border border-gray-200 bg-gray-50 flex items-center justify-center">

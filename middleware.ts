@@ -46,19 +46,25 @@ export default async function middleware(req: NextRequest) {
     return NextResponse.redirect(redirectUrl);
   }
 
+  if (curPath === "/stores" || curPath.startsWith("/stores/")) {
+    const redirectUrl = req.nextUrl.clone();
+    redirectUrl.pathname = curPath.replace(/^\/stores(?=\/|$)/, "/s");
+    return NextResponse.redirect(redirectUrl);
+  }
+
   // Stores
-  if (curPath.startsWith("/stores")) {
+  if (curPath === "/s" || curPath.startsWith("/s/")) {
     if (curPath.includes("/promotions/")) {
       if (curPath.includes("/edit")) {
         // TODO: Parse store slug and flyer uid from the URL and check if the user has access to that store and flyer. If not, return a 403 response.
         const authUser = await authorize(authToken);
         if (!authUser) return NextResponse.redirect(new URL(`/auth/login?return=${curPath}`, req.url));
 
-        // Example of parsing the URL: /stores/:storeSlug/promotions/:flyerUid/edit
+        // Example of parsing the URL: /s/:storeSlug/promotions/:flyerUid/edit
         const pathParts = curPath.split("/");
         const storeSlug = pathParts[2];
         const flyerUid = pathParts[4];
-        if (pathParts[5] !== "edit") {
+        if (!storeSlug || !flyerUid || pathParts[5] !== "edit") {
           return new NextResponse("Invalid URL", { status: 400 });
         }
       }

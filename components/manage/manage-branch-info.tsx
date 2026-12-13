@@ -122,7 +122,7 @@ export default function ManageBranchInfo({
                 />
               </InputGroup>
               <FieldDescription>
-                pricetra.com/stores/{branch.storeSlug}/
+                pricetra.com/s/{branch.storeSlug}/
                 {slugify(editSlug || "", { lower: true, strict: true })}
               </FieldDescription>
               <div className="flex flex-row gap-2 mt-2">

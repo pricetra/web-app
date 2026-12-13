@@ -55,12 +55,12 @@ export default async function ManageStorePage({ params }: Props) {
   const cookieStore = await cookies();
   const authToken = cookieStore.get(AUTH_TOKEN_KEY)?.value;
   if (!authToken) {
-    redirect(`/auth/login?return=/stores/${storeData.slug}/manage`);
+    redirect(`/auth/login?return=/s/${storeData.slug}/manage`);
   }
 
   const storeUser = await storeUserAuthorized(authToken, storeData.id);
   if (!storeUser) {
-    redirect(`/stores/${storeData.slug}`);
+    redirect(`/s/${storeData.slug}`);
   }
 
   return (

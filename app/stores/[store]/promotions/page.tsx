@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      url: `https://pricetra.com/stores/${storeData.slug}/promotions`,
+      url: `https://pricetra.com/s/${storeData.slug}/promotions`,
     },
   };
 }

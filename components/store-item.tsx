@@ -14,7 +14,7 @@ export default function StoreItem({
     ? createCloudinaryUrl(store.logo, 64, 64)
     : "/placeholder-store.png";
 
-  const href = branch ? `/stores/${store.slug}/${branch.slug}` : `/stores/${store.name}`;
+  const href = branch ? `/s/${store.slug}/${branch.slug}` : `/s/${store.name}`;
 
   return (
     <div className="flex items-center gap-3">

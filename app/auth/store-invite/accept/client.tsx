@@ -56,7 +56,7 @@ export default function AcceptInviteClient({
         document.title = "Invite accepted";
 
         setTimeout(() => {
-          router.replace(`/stores/${store}/${branch ?? ""}`);
+          router.replace(`/s/${store}/${branch ?? ""}`);
         }, 1000);
       })
       .catch(() => {

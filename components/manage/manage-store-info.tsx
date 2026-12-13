@@ -93,7 +93,7 @@ export default function ManageStoreInfo({
               </InputGroup>
               {editName.length > 0 && (
                 <FieldDescription>
-                  pricetra.com/stores/
+                  pricetra.com/s/
                   {slugify(editName, { lower: true, strict: true })}
                 </FieldDescription>
               )}

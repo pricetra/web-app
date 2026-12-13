@@ -96,7 +96,7 @@ export default function FlyerCard({ flyer, store }: FlyerCardProps) {
           {flyer.status === StorefrontFlyerStatus.Draft && <Button
             onClick={(e) => {
               e.preventDefault();
-              router.push(`/stores/${store.slug}/promotions/${flyer.uid}/edit`);
+              router.push(`/s/${store.slug}/promotions/${flyer.uid}/edit`);
             }}
             variant="outline"
             size="xs"

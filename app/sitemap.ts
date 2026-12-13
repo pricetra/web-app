@@ -98,7 +98,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 1,
     },
     {
-      url: `${URL}/stores`,
+      url: `${URL}/s`,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.9,
@@ -106,7 +106,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     // stores
     ...(stores.map((s) => ({
-      url: `${URL}/stores/${s.slug}`,
+      url: `${URL}/s/${s.slug}`,
       lastModified: new Date(),
       changeFrequency: "always",
       priority: 0.9,

@@ -146,7 +146,7 @@ export default function StoreDetailClient({ slug }: StoreDetailClientProps) {
                   </InputGroup>
                   {editName.length > 0 && (
                     <FieldDescription>
-                      pricetra.com/stores/
+                      pricetra.com/s/
                       {slugify(editName, { lower: true, strict: true })}
                     </FieldDescription>
                   )}
@@ -197,7 +197,7 @@ export default function StoreDetailClient({ slug }: StoreDetailClientProps) {
                     />
                   </InputGroup>
                   <FieldDescription>
-                    pricetra.com/stores/
+                    pricetra.com/s/
                     {slugify(editSlug || "", { lower: true, strict: true })}
                   </FieldDescription>
                   <div className="flex flex-row gap-2 mt-2">

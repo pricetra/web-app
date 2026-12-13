@@ -102,7 +102,7 @@ export default function BranchPageClient({
   const topHeight = useMemo(() => navbarHeight + 65, [navbarHeight]);
 
   const paginatorUrlBase = useMemo(
-    () => `/stores/${store.slug}/${branch.slug}`,
+    () => `/s/${store.slug}/${branch.slug}`,
     [store.slug, branch.slug],
   );
 
@@ -124,9 +124,9 @@ export default function BranchPageClient({
     // TODO: branch online address
     setPageIndicator(
       <NavPageIndicator
-        href={`/stores/${store.slug}`}
+        href={`/s/${store.slug}`}
         title={store.name}
-        titleHref={`/stores/${store.slug}/${branch.slug}`}
+        titleHref={`/s/${store.slug}/${branch.slug}`}
         imgSrc={createCloudinaryUrl(
           store.logo,
           100,
@@ -139,7 +139,7 @@ export default function BranchPageClient({
       />,
     );
     setSearchPlaceholder(`Search ${branch.name}`);
-    setSearchQueryPath(`/stores/${store.slug}/${branch.slug}`);
+    setSearchQueryPath(`/s/${store.slug}/${branch.slug}`);
     setSearchBadge(branch.name ?? store.name ?? undefined);
     setSubHeader(<ProductFilterNavToolbar baseUrl="" />);
 
@@ -253,7 +253,7 @@ export default function BranchPageClient({
                         const categories = categoriesFromChild(
                           category as Category,
                         );
-                        const linkBase = `/stores/${store.slug}/${branch.slug}`;
+                        const linkBase = `/s/${store.slug}/${branch.slug}`;
                         const link = `${linkBase}?categoryId=${category.id}&category=${category.name}`;
                         const prevCategory =
                           categories.at(categories.length - 2) ?? category;
@@ -369,7 +369,7 @@ export default function BranchPageClient({
           <div className="p-5 mb-10">
             <h3 className="font-semibold text-lg">Filters</h3>
             <ProductFiltersOptions
-              searchBaseUrl={`/stores/${store.slug}/${branch.slug}`}
+              searchBaseUrl={`/s/${store.slug}/${branch.slug}`}
             />
           </div>
 

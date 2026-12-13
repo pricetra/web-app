@@ -23,7 +23,7 @@ export default function FlyerEditorClient({ flyer }: FlyerEditorClientProps) {
   useLayoutEffect(() => {
     if (!flyer.store) return;
 
-    const storeHref = `/stores/${flyer.store.slug}${flyer.branch ? `/${flyer.branch.slug}` : ""}`;
+    const storeHref = `/s/${flyer.store.slug}${flyer.branch ? `/${flyer.branch.slug}` : ""}`;
     resetAll();
     setPageIndicator(
       <NavPageIndicator
@@ -36,7 +36,7 @@ export default function FlyerEditorClient({ flyer }: FlyerEditorClientProps) {
       />,
     );
     setSearchPlaceholder(`Search ${flyer.store.name}`);
-    setSearchQueryPath(`/stores/${flyer.store.slug}`);
+    setSearchQueryPath(`/s/${flyer.store.slug}`);
 
     return () => {
       resetAll();

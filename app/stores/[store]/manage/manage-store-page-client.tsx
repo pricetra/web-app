@@ -42,13 +42,13 @@ export default function ManageStorePageClient({ store }: { store: Store }) {
           100,
           startOfNextSundayUTC(),
         )}
-        href={`/stores/${store.slug}`}
-        titleHref={`/stores/${store.slug}/manage`}
-        subTitleHref={`/stores/${store.slug}/manage`}
+        href={`/s/${store.slug}`}
+        titleHref={`/s/${store.slug}/manage`}
+        subTitleHref={`/s/${store.slug}/manage`}
       />,
     );
     setSearchPlaceholder(`Search ${store.name}`);
-    setSearchQueryPath(`/stores/${store.slug}`);
+    setSearchQueryPath(`/s/${store.slug}`);
 
     return () => {
       resetAll();
@@ -142,7 +142,7 @@ export default function ManageStorePageClient({ store }: { store: Store }) {
           <ManageBranchList
             store={store}
             branchHref={(branchSlug) =>
-              `/stores/${store.slug}/${branchSlug}/manage`
+              `/s/${store.slug}/${branchSlug}/manage`
             }
           />
         </section>

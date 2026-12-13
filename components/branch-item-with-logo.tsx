@@ -39,7 +39,7 @@ export default function BranchItemWithLogo({
       <div className="flex flex-1 flex-row gap-4">
         {!hideStoreLogo && (
           <Link
-            href={`/stores/${branch.storeSlug}`}
+            href={`/s/${branch.storeSlug}`}
             className="block min-w-[40px] sm:min-w-[50px]"
           >
             <Image
@@ -58,7 +58,7 @@ export default function BranchItemWithLogo({
         )}
         <div className="flex-1 flex flex-row">
           <Link
-            href={`/stores/${branch.storeSlug}/${branch.slug}`}
+            href={`/s/${branch.storeSlug}/${branch.slug}`}
             className="flex flex-col"
           >
             {branchTagline && (
@@ -102,7 +102,7 @@ export default function BranchItemWithLogo({
         </div>
       </div>
 
-      <Link href={`/stores/${branch.storeSlug}/${branch.slug}`} className="p-2">
+      <Link href={`/s/${branch.storeSlug}/${branch.slug}`} className="p-2">
         <FiChevronRight className="size-[20px]" />
       </Link>
     </div>
